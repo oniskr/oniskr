@@ -33,6 +33,12 @@
   <img height="170" src="https://streak-stats.demolab.com/?user=oniskr&theme=tokyonight&hide_border=true" alt="GitHub streak"/>
 </p>
 
+## 🐍 Contribution snake
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/oniskr/oniskr/output/github-snake.svg" alt="snake"/>
+</p>
+
 ## 🛠 Stack
 
 <p align="center">
