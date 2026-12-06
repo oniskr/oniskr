@@ -11,6 +11,13 @@
   <img src="https://komarev.com/ghpvc/?username=oniskr&color=blueviolet&style=flat-square&label=Profile+views" alt="Profile views"/>
 </p>
 
+## 🧑‍💻 About me
+
+- 🚀 Building and running production services that power several businesses
+- 🐍 Mostly Python and APIs
+- ⚙️ Automating everything that can be automated
+- 🔒 Most of my work lives in private repositories
+
 ## 📊 Stats
 
 <p align="center">
