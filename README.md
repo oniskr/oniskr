@@ -64,6 +64,8 @@
   <img src="https://img.shields.io/badge/Sentry-362D59?style=flat-square&logo=sentry&logoColor=white" alt="Sentry"/>
 </p>
 
+<p align="center"><i>Thanks for stopping by ✨</i></p>
+
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00D4FF,100:7F00FF&height=120&section=footer" alt="footer"/>
 </p>
