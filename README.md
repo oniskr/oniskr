@@ -3,8 +3,7 @@
 </p>
 
 <p align="center">
-  I build products that quietly keep real businesses running.<br/>
-  Python · APIs · automation
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=A78BFA&center=true&vCenter=true&width=640&lines=Hi%2C+I'm+Dosi+%F0%9F%91%8B;I+build+products+that+run+real+businesses;Python+%C2%B7+APIs+%C2%B7+automation" alt="typing"/>
 </p>
 
 <p align="center">
