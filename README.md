@@ -6,6 +6,7 @@
 </p>
 
 <p align="center">
+  <a href="https://github.com/oniskr?tab=achievements"><img src="https://img.shields.io/badge/%F0%9F%8F%85_Achievements-view-gold?style=flat-square" alt="Achievements"/></a>
   <img src="https://komarev.com/ghpvc/?username=oniskr&color=blueviolet&style=flat-square&label=Profile+views" alt="Profile views"/>
 </p>
 
