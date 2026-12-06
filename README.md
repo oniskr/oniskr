@@ -1,4 +1,6 @@
-<h1 align="center">Hi, I'm Dosi 👋</h1>
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7F00FF,100:00D4FF&height=200&section=header&text=Dosi&fontSize=70&fontColor=ffffff&fontAlignY=35&animation=twinkling&desc=builder%20%C2%B7%20automation%20%C2%B7%20python&descAlignY=58" alt="header"/>
+</p>
 
 <p align="center">
   I build products that quietly keep real businesses running.<br/>
