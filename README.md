@@ -19,6 +19,14 @@
 - 🤖 LLM-powered tooling where it actually saves time
 - 🔒 Most of my work lives in private repositories
 
+## 🏅 Achievements
+
+<p align="center">
+  <a href="https://github.com/oniskr?tab=achievements"><img src="https://github.githubassets.com/images/modules/profile/achievements/quickdraw-default.png" width="80" alt="Quickdraw"/></a>
+  <a href="https://github.com/oniskr?tab=achievements"><img src="https://github.githubassets.com/images/modules/profile/achievements/yolo-default.png" width="80" alt="YOLO"/></a>
+  <a href="https://github.com/oniskr?tab=achievements"><img src="https://github.githubassets.com/images/modules/profile/achievements/pull-shark-default.png" width="80" alt="Pull Shark"/></a>
+</p>
+
 ## 📊 Stats
 
 <p align="center">
