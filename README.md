@@ -36,7 +36,11 @@
 ## 🐍 Contribution snake
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/oniskr/oniskr/output/github-snake.svg" alt="snake"/>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/oniskr/oniskr/output/github-snake-dark.svg"/>
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/oniskr/oniskr/output/github-snake.svg"/>
+    <img src="https://raw.githubusercontent.com/oniskr/oniskr/output/github-snake.svg" alt="snake"/>
+  </picture>
 </p>
 
 ## 🛠 Stack
